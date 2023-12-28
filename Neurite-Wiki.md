@@ -10,7 +10,7 @@ It is a coding project, it is a philosophical endeavor, and it is an interactive
 
 ## The Fractal Terrain
 
-To start, fractals are not familiar to all. In fact, I am often surprised at how little they are generally known given the magnitude of their importance to so many aspects of life. Yet so much is associated to them. To the credit of any skeptics of the topic, there are plenty of reasons to be cautious around these ideas, and for a number of reasons - there is an incredible level of precision that is lost via surface level analysis of the topic. However, skeptics and enthusiasts alike may overlook the profound precision and depth fractals offer. They're not just mathematical curiosities; they're woven into the very fabric of our understanding and the universe itself.
+To start, fractals are not familiar to all. In fact, I am often surprised at how little they are generally known given the magnitude of their importance to so many aspects of life. Yet so much is associated with them. To the credit of any skeptics of the topic, there are plenty of reasons for caution around these ideas, and for a number of reasons - there is an incredible level of precision that is lost via surface level analysis of the topic. Regardless, skeptics and enthusiasts alike can still overlook the profound depth fractals display. This in not just a superficial depth - they are not just mathematical curiosities; they're woven into the very fabric of our understanding and the universe itself.
 
 To start, one essential concept is the idea of fractal dimension.
 
@@ -26,11 +26,15 @@ When looking at a tree, we can compare the shape of the trunk to its branches. W
 
 In the context of fractals, dimension is not a whole number (1, 2, 3...) but a fraction (hence fractal) that denotes how a structure can fill space more than a line (1D) but less than a solid surface (2D). The branches of a tree spread out in ways more complex than a line but in ways that don't fully occupy a plane or volume like integer dimension shapes. This is similar to the Sierpinski Triangle, where the pattern occupies more space than a single line but less than a full 2D area. 
 
-This fractal characteristic is also at the essence of writing and the formation of habits. Just as repetition in fractals builds layers and complexity, so does repetition in writing strengthen memory and establish habit. Every mark is a continuation of a thread that has been winding itself through time - since time. In this way, the fractal nature of trees and the Sierpinski Triangle becomes a metaphor for the patterns that shape our existence, illustrating how complexity arises from the simple act of repetition, both in nature and in human life.
+This fractal characteristic is also at the essence of writing and the formation of habits. Just as repetition in fractals builds layers and complexity, so does repetition in writing strengthen memory and establish habit. Every action is a continuation of a thread that has been winding itself through time - since time. In this way, the fractal nature of trees and the Sierpinski Triangle becomes a metaphor for the patterns that shape our existence, illustrating how complexity arises from the simple act of repetition, both in nature and in human life.
 
 for more, see [Stephen Wolfram](https://www.youtube.com/watch?v=fLMZAHyrpyo)
 
-However, the "perfection" of computer generated fractals is not the same as what goes on in the world. There are times when the conditions are right for patterns to emerge and complexify, and there are times when these basins of stability are lost. Fractals can be broken. This is a key aspect of what Neurite seeks to address in its future iterations. If you are interested in looking at the code, go to [mandelbrot.js](https://github.com/satellitecomponent/Neurite/blob/main/js/mandelbrot/mandelbrot_v1_0_1.js) and replace the current `mand_step` with the below,
+However, the "perfection" of computer generated fractals is not the same as what goes on in the "real" world. There are times when the conditions are right for patterns to emerge and complexify, and there are times when these basins of stability are lost. Fractals can be broken. This is a key aspect of what Neurite seeks to address in its future iterations. 
+
+To demonstrate lets apply some randomness to our calculations of the iterative equation that generates Neurite's real time fractal rendering.
+
+If you are interested in looking at the code, go to [mandelbrot.js](https://github.com/satellitecomponent/Neurite/blob/main/js/mandelbrot/mandelbrot_v1_0_1.js) and replace the current `mand_step` with the below,
 
 ```js
 function mand_step(z, c) {
